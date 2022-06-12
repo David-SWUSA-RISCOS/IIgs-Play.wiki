@@ -1,0 +1,13 @@
+h2. IIgs-Play
+
+Herein we will explore having fun with the Apple IIgs computer, pushing the limits of GS/OS and just generally having fun.
+
+Among the todo list includes:
+* Write some demonstrations to show what can be done with QuickDraw II, using the correct methods.
+* Write some demonstrations of pushing the limits at the HW.
+* Play in ProDOS.
+* Write a ToolSet or two.
+* Play around in Sound, a strong point of the IIgs.
+* Have a bit of fun with Pascal and Assembler.
+
+In sum: Have fun.  This is a place to play, nothing more nothing less.
